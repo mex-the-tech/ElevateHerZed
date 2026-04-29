@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Elevate Her Innovation Hub | Empowering Zambian Women & Girls</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FEFCF5;
+      color: #1E1E2F;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    /* Color palette — vibrant & warm, Zambia-inspired green + empowering purple */
+    :root {
+      --primary: #6A1B9A;     /* deep purple: innovation, ambition */
+      --primary-dark: #4A0072;
+      --secondary: #F5A623;    /* warm gold: energy, sun, creativity */
+      --accent-green: #2E7D32; /* Zambian green, growth */
+      --light-bg: #FFF8F0;
+      --gray-light: #F5F2EC;
+      --gray-mid: #E2DFD7;
+      --text-dark: #2D2A32;
+      --text-soft: #4A4652;
+      --white: #FFFFFF;
+      --shadow-sm: 0 8px 20px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 20px 30px -12px rgba(0, 0, 0, 0.1);
+      --border-radius: 1.25rem;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Navigation */
+    .navbar {
+      background: var(--white);
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+      backdrop-filter: blur(0px);
+    }
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .logo h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--primary-dark);
+      letter-spacing: 1px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      list-style: none;
+    }
+    .nav-links li a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--text-dark);
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+    .nav-links li a:hover, .nav-links li a.active {
+      color: var(--primary);
+    }
+    .btn-donate-nav {
+      background: var(--primary);
+      color: white !important;
+      padding: 0.5rem 1.3rem;
+      border-radius: 40px;
+      transition: 0.2s;
+    }
+    .btn-donate-nav:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+    .menu-toggle {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: var(--primary);
+    }
+
+    /* Buttons & common */
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      text-align: center;
+      border: none;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 4px 12px rgba(106, 27, 154, 0.3);
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(106, 27, 154, 0.2);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+    .btn-outline:hover {
+      background: var(--primary);
+      color: white;
+    }
+    .btn-secondary {
+      background: var(--secondary);
+      color: #2D2A32;
+    }
+    .btn-secondary:hover {
+      background: #E69500;
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, rgba(106,27,154,0.05) 0%, rgba(245,166,35,0.08) 100%), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1400&auto=format');
+      background-size: cover;
+      background-position: center 40%;
+      position: relative;
+      padding: 5rem 0 6rem;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 248, 240, 0.82);
+      z-index: 1;
+    }
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+    .hero-content {
+      max-width: 680px;
+    }
+    .hero-content h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      color: #2D2A32;
+    }
+    .hero-gradient-text {
+      background: linear-gradient(120deg, var(--primary), var(--secondary));
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .hero-content p {
+      font-size: 1.2rem;
+      color: var(--text-soft);
+      margin-bottom: 2rem;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    /* Section styling */
+    section {
+      padding: 5rem 0;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: var(--text-dark);
+    }
+    .section-sub {
+      text-align: center;
+      color: var(--text-soft);
+      max-width: 700px;
+      margin: 0 auto 3rem auto;
+      font-size: 1.1rem;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: var(--white);
+      border-radius: var(--border-radius);
+      padding: 2rem 1.5rem;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s;
+      text-align: center;
+      border: 1px solid var(--gray-mid);
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-md);
+    }
+    .card-icon {
+      font-size: 2.5rem;
+      color: var(--primary);
+      margin-bottom: 1.2rem;
+    }
+    .card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.8rem;
+    }
+    .stats-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2.5rem;
+      margin-top: 2rem;
+    }
+    .stat-item {
+      background: white;
+      padding: 2rem 2rem;
+      border-radius: 2rem;
+      min-width: 180px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border-bottom: 4px solid var(--secondary);
+    }
+    .stat-number {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      border-left: 6px solid var(--secondary);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 1rem;
+      border: 1px solid var(--gray-mid);
+      font-family: inherit;
+      transition: 0.2s;
+      background: white;
+    }
+    .contact-form input:focus, .contact-form textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(106,27,154,0.1);
+    }
+    .contact-info {
+      background: var(--light-bg);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+    }
+    .contact-info i {
+      width: 2rem;
+      color: var(--primary);
+    }
+
+    footer {
+      background: #1E1E2F;
+      color: #ddd;
+      padding: 3rem 0 1.5rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .footer-col h4 {
+      color: white;
+      margin-bottom: 1rem;
+      font-size: 1.2rem;
+    }
+    .footer-col p, .footer-col a {
+      color: #cbcbcb;
+      text-decoration: none;
+      line-height: 1.8;
+    }
+    .social-icons a {
+      font-size: 1.5rem;
+      margin-right: 1rem;
+      color: #ddd;
+      transition: 0.2s;
+    }
+    .social-icons a:hover {
+      color: var(--secondary);
+    }
+    .copyright {
+      text-align: center;
+      border-top: 1px solid #333;
+      padding-top: 2rem;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 1.2rem;
+        background: white;
+        padding: 1.8rem 0;
+        margin-top: 1rem;
+        border-radius: 1.5rem;
+      }
+      .nav-links.active {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      .hero-content h1 {
+        font-size: 2.2rem;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .stats-grid {
+        gap: 1rem;
+      }
+      .stat-item {
+        padding: 1rem;
+        min-width: 140px;
+      }
+    }
+    @media (max-width: 560px) {
+      .hero-buttons {
+        flex-direction: column;
+      }
+      .btn {
+        text-align: center;
+      }
+      .section-title {
+        font-size: 1.8rem;
+      }
+    }
+    .donate-banner {
+      background: linear-gradient(120deg, var(--primary-dark), var(--primary));
+      padding: 2rem;
+      border-radius: 2rem;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-wrapper">
+      <div class="logo">
+        <h1>Elevate Her</h1>
+        <p>Innovation Hub • Zambia</p>
+      </div>
+      <div class="menu-toggle" id="mobileMenu">
+        <i class="fas fa-bars"></i>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#donate" class="btn-donate-nav" id="donateNavBtn">Donate <i class="fas fa-heart"></i></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Empower. Innovate.<br><span class="hero-gradient-text">Lead.</span> The Future is Her.</h1>
+          <p>Elevate Her Innovation Hub is on a mission to bridge the gender digital divide in Zambia — equipping women and girls with tech skills, entrepreneurship tools, and leadership to build a brighter tomorrow.</p>
+          <div class="hero-buttons">
+            <a href="#programs" class="btn btn-primary">Explore Programs <i class="fas fa-arrow-right"></i></a>
+            <a href="#contact" class="btn btn-outline">Partner with Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">Who We Are</h2>
+        <div class="section-sub">A Zambian-led non-profit creating inclusive innovation spaces for women and girls across the nation.</div>
+        <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center;">
+          <div style="flex:1.2;">
+            <p style="font-size: 1.1rem; margin-bottom: 1rem;">Founded in 2021 in Lusaka, <strong>Elevate Her Innovation Hub</strong> is dedicated to closing the STEM and entrepreneurship gap. We provide hands-on training, mentorship, and resources to young women, aspiring founders, and rural communities. From coding bootcamps to agri-tech accelerators, we believe that when you elevate a woman, you elevate an entire community.</p>
+            <p style="margin-bottom: 1rem;">Our flagship programs have reached over 1,200+ women in Lusaka, Copperbelt, and Eastern Province, partnering with local universities, tech companies, and the Ministry of Gender. We are creating Zambia's next generation of female change-makers.</p>
+            <a href="#programs" class="btn btn-primary" style="margin-top: 10px;">Learn More <i class="fas fa-chevron-right"></i></a>
+          </div>
+          <div style="flex: 0.9; border-radius: 2rem; overflow: hidden; box-shadow: var(--shadow-md);">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&auto=format" alt="Zambian women collaborating in tech workshop" style="width:100%; height: auto; display: block;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" style="background: var(--gray-light);">
+      <div class="container">
+        <h2 class="section-title">Our Flagship Programs</h2>
+        <div class="section-sub">Empowering through knowledge, resources, and real-world opportunities.</div>
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-icon"><i class="fas fa-code"></i></div>
+            <h3>Code & Create</h3>
+            <p>Web development, AI literacy, data science, and UI/UX bootcamps. Preparing young women for digital careers and remote opportunities.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Her Business Accelerator</h3>
+            <p>Seed funding readiness, business model validation, and market access — supporting Zambian women-led startups from idea to scale.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+            <h3>Digital Literacy Outreach</h3>
+            <p>Mobile training vans & community labs reaching rural districts, reducing the digital gender gap one village at a time.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fas fa-chalkboard-user"></i></div>
+            <h3>Mentorship & Leadership</h3>
+            <p>1:1 mentorship with top female engineers, CEOs, and policy makers. Annual leadership summits and professional networking.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact + Stats + Testimonial -->
+    <section id="impact">
+      <div class="container">
+        <h2 class="section-title">Our Impact Across Zambia</h2>
+        <div class="section-sub">Real results, real change — since 2021.</div>
+        <div class="stats-grid">
+          <div class="stat-item"><div class="stat-number">1,200+</div><div>Women & Girls Trained</div></div>
+          <div class="stat-item"><div class="stat-number">45+</div><div>Startups Launched</div></div>
+          <div class="stat-item"><div class="stat-number">14</div><div>Communities Reached</div></div>
+          <div class="stat-item"><div class="stat-number">86%</div><div>Graduate Employment/Up-skilled</div></div>
+        </div>
+        <div style="margin-top: 3rem;">
+          <div class="testimonial-card">
+            <i class="fas fa-quote-left" style="font-size: 2rem; color: var(--secondary); margin-bottom: 1rem; display: inline-block;"></i>
+            <p style="font-size: 1.1rem; font-style: italic; margin-bottom: 1rem;">“Elevate Her changed my life. I went from having basic phone knowledge to building my own e-commerce platform for my local fashion brand. Today I employ three other women in Lusaka. This hub is a blessing.”</p>
+            <div style="font-weight: 700;">— Nambela C., Cohort '23 Graduate</div>
+            <div style="color: var(--text-soft);">Her Digital Business, Lusaka</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Donate CTA Section -->
+    <section id="donate" style="padding-top: 0;">
+      <div class="container">
+        <div class="donate-banner">
+          <h3 style="font-size: 1.8rem;">Support Her Tomorrow, Today</h3>
+          <p style="margin: 1rem 0;">Your donation funds scholarships, tech equipment, and rural outreach. Every kwacha makes a difference.</p>
+          <button id="donateNowBtn" class="btn btn-secondary" style="background: #FFC107; color:#2D2A32; font-weight: 800;"><i class="fas fa-hand-holding-heart"></i> Donate Now</button>
+          <p style="font-size: 0.8rem; margin-top: 1rem;">🔹 Tax-deductible in Zambia 🔹 Every contribution is transparently used for impact.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Reach Out & Partner</h2>
+        <div class="section-sub">Interested in volunteering, sponsoring a workshop, or collaborating? Let's talk.</div>
+        <div class="contact-grid">
+          <div>
+            <form id="contactForm" class="contact-form">
+              <input type="text" id="contactName" placeholder="Full Name" required>
+              <input type="email" id="contactEmail" placeholder="Email Address" required>
+              <textarea id="contactMsg" rows="4" placeholder="Tell us how you'd like to get involved..."></textarea>
+              <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+              <p id="formFeedback" style="margin-top: 10px; font-size: 0.9rem;"></p>
+            </form>
+          </div>
+          <div class="contact-info">
+            <h3><i class="fas fa-map-marker-alt"></i> Visit Our Hub</h3>
+            <p>Plot 17, Great East Road, Olympia Park, Lusaka, Zambia</p>
+            <p><i class="fas fa-phone-alt"></i> +260 976 123 456</p>
+            <p><i class="fas fa-envelope"></i> hello@elevateherhub.org.zm</p>
+            <p><i class="fas fa-clock"></i> Mon - Fri: 9:00 - 17:00 CAT</p>
+            <div style="margin-top: 1.5rem;">
+              <h4>Follow Our Journey</h4>
+              <div class="social-icons" style="margin-top: 0.5rem;">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Elevate Her Innovation Hub</h4>
+          <p>Creating pathways for Zambian women in STEM, entrepreneurship, and leadership. The future is innovative, and it's female.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <p><a href="#about">About Us</a></p>
+          <p><a href="#programs">Programs</a></p>
+          <p><a href="#impact">Impact Stories</a></p>
+          <p><a href="#donate">Support our work</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Stay updated with our latest workshops & success stories.</p>
+          <div style="display: flex; gap: 8px; margin-top: 10px;">
+            <input type="email" id="newsEmail" placeholder="Your email" style="padding: 8px; border-radius: 30px; border: none; width: 70%;">
+            <button id="newsBtn" style="background: var(--secondary); border: none; border-radius: 30px; padding: 0 12px;"><i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Elevate Her Innovation Hub — Zambia. All rights reserved. | Building a digital nation, one woman at a time.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobileMenu');
+    const navLinks = document.getElementById('navLinks');
+    mobileBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Smooth scroll for anchor links and close mobile menu on click
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === "#") return;
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          e.preventDefault();
+          targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (navLinks.classList.contains('active')) navLinks.classList.remove('active');
+        }
+      });
+    });
+
+    // Donate Alert (simulate action)
+    const donateBtns = document.querySelectorAll('#donateNowBtn, #donateNavBtn');
+    donateBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        alert("💜 Thank you for your generosity! Our donation portal is launching soon. For now, you can support via mobile money: 0976123456 (Elevate Her Trust). Every kwacha counts!");
+      });
+    });
+
+    // Contact Form Handler
+    const contactForm = document.getElementById('contactForm');
+    const formFeedback = document.getElementById('formFeedback');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const msg = document.getElementById('contactMsg').value.trim();
+      if (!name || !email || !msg) {
+        formFeedback.innerHTML = '<span style="color:#c0392b;">Please fill all fields 💡</span>';
+        return;
+      }
+      if (!email.includes('@') || !email.includes('.')) {
+        formFeedback.innerHTML = '<span style="color:#c0392b;">Please provide a valid email address.</span>';
+        return;
+      }
+      formFeedback.innerHTML = '<span style="color:#2E7D32;">✨ Thank you, ' + name + '! Our team will reach out within 48 hours. Together we elevate her!</span>';
+      contactForm.reset();
+      setTimeout(() => { formFeedback.innerHTML = ''; }, 5000);
+    });
+
+    // Newsletter signup
+    const newsBtn = document.getElementById('newsBtn');
+    const newsEmail = document.getElementById('newsEmail');
+    if (newsBtn) {
+      newsBtn.addEventListener('click', () => {
+        const emailVal = newsEmail.value.trim();
+        if (!emailVal || !emailVal.includes('@')) {
+          alert("Please enter a valid email address to subscribe to our newsletter.");
+          return;
+        }
+        alert("🎉 Thank you for subscribing! You’ll receive updates on our Zambian innovation programs.");
+        newsEmail.value = "";
+      });
+    }
+
+    // Simple active nav highlight on scroll (optional)
+    const sections = document.querySelectorAll('section');
+    const navItems = document.querySelectorAll('.nav-links li a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+          current = section.getAttribute('id');
+        }
+      });
+      navItems.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
